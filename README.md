@@ -83,8 +83,8 @@ I'm a **Full Stack Web Developer and Senior Software Engineer** based in Dhaka, 
 |---|---|---|---|
 | **Google Maps B2B Lead Generation & CRM** | Automates business data extraction from Google Maps (names, phones, websites, ratings, categories, locations) and manages leads with status tracking, follow-ups and one-click WhatsApp outreach. | Next.js · Node.js · Express · PostgreSQL · Tailwind CSS · JWT | [Live](https://maplead-lovat.vercel.app/login) · [Client](https://github.com/RaihanIslam51/Google_Map_client) · [Server](https://github.com/RaihanIslam51/Google_Map_Server) |
 | **SmartSchool: School Management System** | Unified platform connecting administrators, teachers, students and parents, with role-based access, attendance, exam management, ID card generation and fee/payment tracking. | Next.js · Node.js · Express · MySQL · JWT · Tailwind CSS | [Live](https://smartschool1.vercel.app) · [Code](https://github.com/RaihanIslam51/school-client) |
-| **InternRadar** | Job and internship discovery platform that aggregates daily opportunities from 1,000+ software companies in one place. | MERN Stack | [Live](https://interrader.vercel.app/login) |
-| **POS System** | Point-of-sale solution for fast checkout, invoice generation, real-time inventory and business insights. | MERN Stack | [Live](https://smartsolutation2.vercel.app/dashboard) |
+| **InternRadar** | Job and internship discovery platform that aggregates daily opportunities from 1,000+ software companies in one place. | FULL Stack | [Live](https://interrader.vercel.app/login) |
+| **POS System** | Point-of-sale solution for fast checkout, invoice generation, real-time inventory and business insights. | FULL Stack | [Live](https://smartsolutation2.vercel.app/dashboard) |
 
 > 💡 More projects and case studies on my **[portfolio website](https://raihanislam.vercel.app)**.
 
