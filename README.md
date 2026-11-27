@@ -139,7 +139,8 @@ I'm open to **full-time, freelance, contract and remote** opportunities. If you'
 | | |
 |---|---|
 | 📧 **Email** | [mdraihan51674@gmail.com](mailto:mdraihan51674@gmail.com) |
-| 💬 **WhatsApp** | [+880 1568 970481](https://wa.me/8801568970481) |
+| 📱 **Phone** | [+880 1568970481](https://wa.me/8801568970481) |
+| 💬 **WhatsApp** | [+880 1956486761](https://wa.me/8801568970481) |
 | 💼 **LinkedIn** | [linkedin.com/in/raihanislam-dev](https://www.linkedin.com/in/raihanislam-dev/) |
 | 🌐 **Portfolio** | [raihanislam.vercel.app](https://raihanislam.vercel.app) |
 | 📍 **Location** | Dhaka, Bangladesh (open to remote worldwide) |
